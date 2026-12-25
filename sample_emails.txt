@@ -1,0 +1,16 @@
+
+Hello Team,
+
+Welcome to our Python Automation Project.
+
+You can contact our team using these email addresses:
+
+poorna@example.com
+support@example.com
+admin@example.org
+contact@example.com
+developer@example.net
+
+For technical support, contact support@example.com.
+
+Thank you!
